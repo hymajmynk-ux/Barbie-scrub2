@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hymajmynk-ux.github.io/Barbie-scrub2/sitemap.xml
